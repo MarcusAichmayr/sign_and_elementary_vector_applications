@@ -138,7 +138,7 @@ General Systems
 ::
 
     sage: S.certify()
-    (True, (5/2, 5))
+    (True, (2, 5))
 
 ::
 

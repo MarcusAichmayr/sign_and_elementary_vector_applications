@@ -58,9 +58,9 @@ To represent these objects, we use a matrix and a list of intervals::
 The package can certify whether the system has a solution or not::
 
     sage: sys.certify()
-    (True, (5/2, 5))
+    (True, (2, 5))
     sage: sys.find_solution()
-    (5/2, 5)
+    (2, 5)
 
 Therefore, the system has a solution.
 
