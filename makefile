@@ -1,13 +1,13 @@
 .PHONY: install test testlong doc doc-pdf
 
 install:
-	sage -pip install --upgrade .
+	python3 -m pip install --upgrade .
 
 test:
-	PYTHONPATH=. sage -t applications/
+	PYTHONPATH=. python3 -m sage.doctest applications/
 
 testlong:
-	PYTHONPATH=. sage -t --long --warn-long 5 applications/
+	PYTHONPATH=. python3 -m sage.doctest --long --warn-long 5 applications/
 
 doc:
 	cd docs && make html
