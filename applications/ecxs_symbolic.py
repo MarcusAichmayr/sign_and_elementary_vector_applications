@@ -99,10 +99,11 @@ Case :math:`1 < \mu < 2`
 Case :math:`\mu = 1`
 ====================
 
-::
+Substituting :math:`\mu = 1` gives a matrix with integer entries.
+We compute its circuits over the integers, which is much faster than over the symbolic ring::
 
     sage: forget()
-    sage: non_negative_vectors(circuits(M(mu=1)))
+    sage: non_negative_vectors(circuits(M(mu=1).change_ring(ZZ)))
     [(0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 0, 0),
      (1, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0),
      (0, 1, 0, 1, 1, 0, 1, 1, 0, 0, 1, 0),
