@@ -32,7 +32,7 @@ There are different commands for certifying the solvability of the system::
 Consult the documentation of the package for the other commands.
 Use the ``timeit`` command to test the runtime of the different commands::
 
-    sage: timeit("S.certify()") # long time
+    sage: timeit("S.certify()") # long time, random
     5 loops, best of 3: 87.5 ms per loop
 
 To compare the runtime with polyhedral computations, we need to translate the system into a polyhedron::
