@@ -4,10 +4,10 @@ install:
 	sage -pip install --upgrade .
 
 test:
-	sage -t applications/
+	PYTHONPATH=. sage -t applications/
 
 testlong:
-	sage -t --long --warn-long 5 applications/
+	PYTHONPATH=. sage -t --long --warn-long 5 applications/
 
 doc:
 	cd docs && make html
