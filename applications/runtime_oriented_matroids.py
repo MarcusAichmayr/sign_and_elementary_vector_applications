@@ -29,13 +29,13 @@ Real Algebraic Numbers
 
 Next, we consider a matrix over the real algebraic numbers::
 
-    sage: P = random_matrix(AA, 4, 8)
+    sage: P = random_matrix(AA, 3, 6)
     sage: om = OrientedMatroid(P)
     sage: om.circuits() # random
-    {(0+-0+0++),
-     (0+0-+0--),
+    {(-00++-),
+     (-++00-),
     ...
-     (+00-+++0)}
+     (00--++)}
     sage: timeit("om.circuits()") # random
-    625 loops, best of 3: 916 μs per loop
+    625 loops, best of 3: 70.5 μs per loop
 """
