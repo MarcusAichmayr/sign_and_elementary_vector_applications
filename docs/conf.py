@@ -178,7 +178,7 @@ man_pages = [
 #  dir menu entry, description, category)
 texinfo_documents = [
     (master_doc, 'applications', u'applications Documentation',
-     author, 'applications', 'One line description of project.',
+     author, 'applications', 'Applications of sign vectors and elementary vectors',
      'Miscellaneous'),
 ]
 
