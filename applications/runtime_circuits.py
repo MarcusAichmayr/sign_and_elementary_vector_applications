@@ -93,21 +93,7 @@ the determinants can occupy a huge amount of memory.
 Therefore, we only compute the support of the circuits::
 
     sage: circuit_supports(P) # random
-    [[0, 1, 2, 3],
-     [0, 1, 2, 4],
-     [0, 1, 2, 5],
-     [0, 1, 3, 4],
-     [0, 1, 3, 5],
-     [0, 1, 4, 5],
-     [0, 2, 3, 4],
-     [0, 2, 3, 5],
-     [0, 2, 4, 5],
-     [0, 3, 4, 5],
-     [1, 2, 3, 4],
-     [1, 2, 3, 5],
-     [1, 2, 4, 5],
-     [1, 3, 4, 5],
-     [2, 3, 4, 5]]
+    [[0, 1, 2], [1, 3], [0, 2, 3]]
     sage: timeit("circuit_supports(P)") # random
-    125 loops, best of 3: 1.94 ms per loop
+    625 loops, best of 3: 366 μs per loop
 """
