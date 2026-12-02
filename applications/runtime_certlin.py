@@ -71,7 +71,7 @@ from certlin import LinearInequalitySystem
 
 def polyhedron_from_general_system(system: LinearInequalitySystem, backend: str = None) -> Polyhedron:
     r"""
-    Return the polynomial associated with the system ``M x in I``.
+    Return a polyhedron that is nonempty if and only if the system has a solution.
 
     INPUT:
 
@@ -79,6 +79,33 @@ def polyhedron_from_general_system(system: LinearInequalitySystem, backend: str 
     - ``backend`` -- a backend for polyhedra (default: ``None``)
 
     To use backends like ``"normaliz"`` and ``"polymake"``, see the documentation of the ``Polyhedron`` class.
+
+    OUTPUT:
+
+    The polyhedron is given by the homogeneous form of the system,
+    where each strict inequality ``a z > 0`` is replaced by ``a z >= 1``.
+    For a homogeneous system, its points are solutions.
+    Otherwise, it has one more coordinate ``t``,
+    and ``y / t`` is a solution for each point ``(y, t)``.
+
+    EXAMPLES::
+
+        sage: from certlin import *
+        sage: from applications.runtime_certlin import polyhedron_from_general_system
+        sage: M = matrix([[1, 0], [0, 1], [1, 1], [0, 1]])
+        sage: I = Intervals.from_bounds([2, 5, 0, -oo], [5, oo, 8, 5], [True, True, False, False], [False, False, False, True])
+        sage: S = LinearInequalitySystem(M, I)
+        sage: P = polyhedron_from_general_system(S)
+        sage: P
+        A 2-dimensional polyhedron in QQ^3 defined as the convex hull of 1 vertex and 2 rays
+        sage: y = P.an_element()
+        sage: y
+        (-7, -15, -3)
+        sage: x = y[:2] / y[2]
+        sage: x
+        (7/3, 5)
+        sage: S.is_solution(x)
+        True
     """
     equalities = []
     inequalities = []
