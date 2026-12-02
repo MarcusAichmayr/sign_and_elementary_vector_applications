@@ -30,9 +30,11 @@ There are different commands for certifying the solvability of the system::
     (False, (0, 0, 240, 60, 120, -180, -120, 240, 0, 0))
 
 Consult the documentation of the package for the other commands.
-Use the ``timeit`` command to test the runtime of the different commands::
+Use the ``timeit`` command to test the runtime of the different commands.
+Since a system keeps the maximal minors it has computed,
+we time the commands for a new system::
 
-    sage: timeit("S.certify()") # long time, random
+    sage: timeit("LinearInequalitySystem(M, I).certify()") # long time, random
     5 loops, best of 3: 87.5 ms per loop
 
 To compare the runtime with polyhedral computations, we need to translate the system into a polyhedron::

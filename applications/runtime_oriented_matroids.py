@@ -21,8 +21,13 @@ We generate a random integer matrix and time the computation of its circuits::
      (0--++0+00-),
     ...
      (-+0+0+0++0)}
-    sage: timeit("om.circuits()") # random
-    125 loops, best of 3: 3.86 ms per loop
+
+An oriented matroid remembers the signs of the maximal minors it has computed,
+so repeated calls of ``om.circuits()`` are faster than the first one.
+Therefore, we time the computation for a new oriented matroid::
+
+    sage: timeit("OrientedMatroid(P).circuits()") # random
+    125 loops, best of 3: 4.09 ms per loop
 
 Real Algebraic Numbers
 ======================
@@ -36,6 +41,6 @@ Next, we consider a matrix over the real algebraic numbers::
      (-++00-),
     ...
      (00--++)}
-    sage: timeit("om.circuits()") # random
-    625 loops, best of 3: 70.5 μs per loop
+    sage: timeit("OrientedMatroid(P).circuits()") # random
+    125 loops, best of 3: 3.01 ms per loop
 """
