@@ -167,8 +167,9 @@ def non_negative_vectors(vectors: list[vector]) -> list[vector]:
     """
     result = []
     for element in vectors:
-        if sign_vector(element) >= 0:
+        signs = sign_vector(element)
+        if signs >= 0:
             result.append(element)
-        elif sign_vector(element) < 0:
+        elif signs < 0:
             result.append(-element)
     return result
