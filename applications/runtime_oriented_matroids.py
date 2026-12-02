@@ -26,7 +26,7 @@ An oriented matroid remembers the signs of the maximal minors it has computed,
 so repeated calls of ``om.circuits()`` are faster than the first one.
 Therefore, we time the computation for a new oriented matroid::
 
-    sage: timeit("OrientedMatroid(P).circuits()") # random
+    sage: timeit("OrientedMatroid(P).circuits()") # long time, random
     125 loops, best of 3: 4.09 ms per loop
 
 Real Algebraic Numbers
@@ -41,6 +41,6 @@ Next, we consider a matrix over the real algebraic numbers::
      (-++00-),
     ...
      (00--++)}
-    sage: timeit("OrientedMatroid(P).circuits()") # random
+    sage: timeit("OrientedMatroid(P).circuits()") # long time, random
     125 loops, best of 3: 3.01 ms per loop
 """
