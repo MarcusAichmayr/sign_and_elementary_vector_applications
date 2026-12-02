@@ -26,7 +26,7 @@ We generate a random integer matrix and time the computation of its circuits::
 Field Extensions
 ================
 
-Next, we generate a matrix over :math:`\mathbb{Z}[\sqrt{2}]`::
+Next, we generate a matrix over :math:`\mathbb{Q}(\sqrt{2})`::
 
     sage: F = NumberField(x^2 - 2, name="a")
     sage: P = random_matrix(F, 3, 6)
@@ -49,7 +49,7 @@ Next, we generate a matrix over :math:`\mathbb{Z}[\sqrt{2}]`::
     sage: timeit("circuits(P)") # random
     625 loops, best of 3: 709 μs per loop
 
-Now, we generate a matrix over :math:`\mathbb{Z}[\sqrt{2}, \sqrt{3}, \sqrt{5}]`::
+Now, we generate a matrix over :math:`\mathbb{Q}(\sqrt{2}, \sqrt{3}, \sqrt{5})`::
 
     sage: F = NumberField([x^2 - 2, x^2 - 3, x^2 - 5], names="a, b, c")
     sage: P = random_matrix(F, 2, 4)
