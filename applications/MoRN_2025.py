@@ -146,8 +146,8 @@ Sign Vector Conditions
 We study uniqueness and existence of complex-balanced equilibria (CBE).
 See also [MHR19]_.
 
-Existence of CBE
-----------------
+Uniqueness of CBE
+-----------------
 
 First, we instantiate the symbolic exponents::
 
@@ -169,7 +169,7 @@ In that case, we obtain conditions on these::
 Robustness of CBE
 -----------------
 
-There is at most one CBE for all small perturbations of kinetic orders::
+There is a unique CBE for all rate constants and all small perturbations of the kinetic orders::
 
     sage: rn.has_robust_cbe() # random order
     [{a > 0, a - c > 0, b > 0}]
