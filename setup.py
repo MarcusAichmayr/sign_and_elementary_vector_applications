@@ -9,7 +9,7 @@ def readfile(filename):
 
 setup(
     name="sign_and_elementary_vector_applications",
-    version="1.1",
+    version="1.2",
     description="Applications of sign vectors and elementary vectors",
     long_description=readfile("README.md"),
     long_description_content_type="text/markdown",
@@ -21,5 +21,5 @@ setup(
         "applications",
     ],
     python_requires=">=3.10",
-    install_requires=["elementary_vectors>=2.4", "sign_vectors>=1.4", "certlin>=1.4", "sign_crn>=2.5"],
+    install_requires=["elementary_vectors>=2.5", "sign_vectors>=1.5", "certlin>=1.5", "sign_crn>=2.6"],
 )
