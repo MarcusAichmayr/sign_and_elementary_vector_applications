@@ -15,6 +15,6 @@ repository-code: "https://github.com/MarcusAichmayr/sign_and_elementary_vector_a
 
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.21323901
+    value: 10.5281/zenodo.24758044
 
 license: "GPL-3.0-or-later"
