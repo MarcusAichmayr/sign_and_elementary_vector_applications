@@ -69,7 +69,7 @@ from sage.geometry.polyhedron.constructor import Polyhedron
 from certlin import LinearInequalitySystem
 
 
-def polyhedron_from_general_system(system: LinearInequalitySystem, backend: str = None) -> Polyhedron:
+def polyhedron_from_general_system(system: LinearInequalitySystem, backend: str | None = None) -> Polyhedron:
     r"""
     Return a polyhedron that is nonempty if and only if the system has a solution.
 
