@@ -138,6 +138,11 @@ def non_negative_vectors(vectors: list[vector]) -> list[vector]:
     Return all vectors that are nonnegative in each component.
     If a vector is nonpositive in each component, its negative is returned.
 
+    Signs of symbolic components are determined using the assumptions on the variables.
+    If a sign cannot be determined, it is treated as zero and a warning is shown.
+    Then a returned vector need not be nonnegative (see the examples).
+    Use ``assume`` so that all signs can be determined.
+
     EXAMPLES::
 
         sage: from applications.ecxs_symbolic import non_negative_vectors
